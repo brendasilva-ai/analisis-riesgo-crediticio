@@ -1,5 +1,15 @@
 # Análisis de riesgo crediticio | Power BI
 
+## Vista previa del dashboard
+
+<img width="2340" height="1703" alt="dashboard_resumen" src="https://github.com/user-attachments/assets/0c044da1-1adb-4b8f-aab8-862bba145e92" />
+
+
+### Hallazgos y recomendaciones
+
+<img width="2340" height="1121" alt="dashboard_hallazgos" src="https://github.com/user-attachments/assets/97528e86-d732-410f-b0f0-65981fe11014" />
+
+
 ## 1. Descripción del proyecto
 
 Proyecto de análisis de datos aplicado al sector financiero, orientado a identificar patrones de incumplimiento de pago en una cartera de 30,000 clientes de tarjetas de crédito.
